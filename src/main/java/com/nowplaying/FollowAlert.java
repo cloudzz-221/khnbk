@@ -83,7 +83,7 @@ public class FollowAlert {
             default -> SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP;
         };
         try {
-            mc.getSoundManager().play(PositionedSoundInstance.master(ev, fs.soundPitch));
+            mc.getSoundManager().play(PositionedSoundInstance.ui(ev, fs.soundPitch));
         } catch (Exception ignored) {}
     }
 
